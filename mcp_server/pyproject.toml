@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ladorani-mcp"
+version = "1.0.0"
+description = "LADO RANI MCP Server — Universal AI Agent Remote Control for Video Recreation"
+requires-python = ">=3.11"
+dependencies = [
+    "mcp>=1.2.0",
+    "httpx>=0.27.0",
+    "pydantic>=2.7.0",
+]
+
+[project.scripts]
+ladorani-mcp = "mcp_server.server:main"
+
+[tool.setuptools]
+packages = ["mcp_server"]
+
+[tool.setuptools.package-dir]
+mcp_server = "."
+

@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #050507;
+  color: #ffffff;
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  letter-spacing: -0.02em;
+}
+
+.cherry-glow {
+  box-shadow: 0 0 28px -6px rgba(225, 29, 72, 0.35);
+}
+
+.studio-grid-bg {
+  background-image: radial-gradient(circle at 18% 12%, rgba(225, 29, 72, 0.12), transparent 36%),
+    radial-gradient(circle at 85% 82%, rgba(255, 255, 255, 0.04), transparent 32%);
+}
